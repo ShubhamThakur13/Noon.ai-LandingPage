@@ -1,0 +1,59 @@
+@font-face {
+  font-family: noon;
+  src: url(Font/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  background-color: black;
+}
+
+main {
+  width: 100%;
+}
+main header {
+  padding: 2rem;
+}
+main header hr {
+  border: none;
+  width: 100%;
+  height: 0.1rem;
+  background: linear-gradient(to right, grey 0%, white 50%, grey 100%);
+}
+main header nav {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+main header nav .left {
+  display: flex;
+  gap: 0.5rem;
+}
+main header nav .left img {
+  width: 1.7rem;
+  height: 1.7rem;
+}
+main header nav .left h2 {
+  font-family: "noon";
+  color: white;
+}
+main header nav .right button {
+  display: flex;
+  gap: 0.4rem;
+  padding: 0.7rem 1rem;
+  background-color: transparent;
+  border: none;
+  color: white;
+  border: 1px solid whitesmoke;
+  border-radius: 50px;
+}
+main .view1 {
+  overflow: hidden;
+}/*# sourceMappingURL=style.css.map */
