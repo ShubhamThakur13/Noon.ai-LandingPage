@@ -6,6 +6,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: "noon";
 }
 
 html,
@@ -13,24 +14,33 @@ body {
   width: 100%;
   height: 100%;
   background-color: black;
+  font-size: clamp(14px, 1vw, 16px);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
 }
 
 main {
   width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+main section, main header {
+  max-width: 1900px;
 }
 main header {
   padding: 2rem;
+  width: 100%;
 }
 main header hr {
   border: none;
   width: 100%;
-  height: 0.1rem;
-  background: linear-gradient(to right, grey 0%, white 50%, grey 100%);
+  height: 0.5px;
+  background: linear-gradient(to right, rgb(0, 0, 0) 5%, white 50%, rgb(0, 0, 0) 95%);
 }
 main header nav {
   display: flex;
   justify-content: space-between;
   margin-bottom: 2rem;
+  align-items: center;
 }
 main header nav .left {
   display: flex;
@@ -43,6 +53,16 @@ main header nav .left img {
 main header nav .left h2 {
   font-family: "noon";
   color: white;
+  font-weight: 300;
+}
+main header nav .right {
+  display: flex;
+}
+main header nav .right #free {
+  display: none;
+}
+main header nav .right #Log {
+  display: none;
 }
 main header nav .right button {
   display: flex;
@@ -55,5 +75,106 @@ main header nav .right button {
   border-radius: 50px;
 }
 main .view1 {
+  position: relative;
+  width: 100%;
+  padding: 5rem 0rem;
+}
+main .view1 .bg-video {
   overflow: hidden;
+  position: absolute;
+}
+main .view1 .bg-video video {
+  -o-object-fit: cover;
+     object-fit: cover;
+  width: 400%;
+  z-index: 1;
+}
+main .view1 .top {
+  width: 100%;
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+main .view1 .top .title {
+  display: flex;
+  justify-content: center;
+  padding-bottom: 1rem;
+}
+main .view1 .top .title h1 {
+  color: white;
+  font-size: 7rem;
+  font-weight: 500;
+  background: url(Images/2c615865dc96b516ce7d2daecfb1b339.gif);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+main .view1 .top .text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 80%;
+  text-align: center;
+  gap: 1rem;
+}
+main .view1 .top .text p {
+  color: white;
+  padding-bottom: 1rem;
+}
+main .view1 .top .text button {
+  padding: 1rem 2rem;
+  background-color: rgba(0, 0, 0, 0.592);
+  color: white;
+  border: none;
+  border: 1px solid white;
+  border-radius: 50px;
+}
+
+@media (min-width: 750px) {
+  main header {
+    padding: 1rem 5rem;
+  }
+  main header nav {
+    padding: 0.5rem 4rem;
+  }
+  main header nav .right {
+    gap: 1rem;
+  }
+  main header nav .right #Menu {
+    display: none;
+  }
+  main header nav .right #free {
+    display: block;
+  }
+  main header nav .right #Log {
+    display: block;
+  }
+  main .view1 .bg-video {
+    position: static;
+  }
+  main .view1 .bg-video video {
+    width: 100%;
+  }
+  main .view1 .top {
+    padding: 1rem 5rem;
+    padding-top: 5rem;
+  }
+  main .view1 .top .title h1 {
+    font-size: 12rem;
+  }
+  main .view1 .top .text p {
+    font-size: 1.2rem;
+    width: 30%;
+  }
+  main .view1 .top .text button {
+    padding: 1rem 2.5rem;
+  }
+}
+@media (min-width: 1900px) {
+  main {
+    align-items: center;
+  }
 }/*# sourceMappingURL=style.css.map */
